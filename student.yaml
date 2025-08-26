@@ -1,0 +1,21 @@
+- firstname: devarajulu
+  lastname: t
+  email: devarajthota@gmail.com
+  addresses: # list of addresses
+  - type: perm
+    doorNo: 123
+    street: gandhiNagar
+  - type: current 
+    doorNo: 123
+    street: gandhiNagar
+
+- firstname: devarajulu
+  lastname: t
+  email: devarajthota@gmail.com
+  addresses: 
+  - type: perm
+    doorNo: 123
+    street: gandhiNagar
+  - type: current 
+    doorNo: 123
+    street: gandhiNagar
